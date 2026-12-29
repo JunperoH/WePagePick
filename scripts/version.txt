@@ -1,0 +1,11 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1,5,0,0),prodvers=(1,5,0,0),mask=0x3f,flags=0x0,OS=0x40004,fileType=0x1,subtype=0x0,date=(0,0)),
+  kids=[StringFileInfo([StringTable('080404B0',[
+    StringStruct('FileDescription','拾页内容分析版 · 微信公众号文章下载器'),
+    StringStruct('InternalName','Shiye'),
+    StringStruct('OriginalFilename','拾页内容分析版.exe'),
+    StringStruct('ProductName','拾页'),
+    StringStruct('FileVersion','1.5.0'),
+    StringStruct('ProductVersion','1.5.0')
+  ])]),VarFileInfo([VarStruct('Translation',[2052,1200])])]
+)

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>拾页 1.5.0 · 公众号文章下载与内容分析 | 使用说明</title>
+<style>
+:root{color-scheme:light;--forest:#086955;--ink:#143538;--soft:#526c6e;--line:#dce7e4;--bg:#f1f6f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.78 'Microsoft YaHei UI','PingFang SC',sans-serif}
+main{margin:0 auto;padding:38px 24px 70px;max-width:1040px}
+header,nav,footer{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header{margin-bottom:30px}header span{display:flex;gap:13px;align-items:center;font-size:22px;font-weight:700}
+header i{width:33px;height:37px;display:inline-block;position:relative;background:#067767;border-radius:8px}
+header i::before{content:"";position:absolute;inset:7px 8px;background:white;border-radius:2px;border-right:4px solid #ffaf4b}
+a{color:var(--forest);text-underline-offset:4px;text-decoration-thickness:1px}
+nav a{font-size:14px}
+section{background:#fff;border:1px solid var(--line);border-radius:19px;padding:32px 40px;margin-bottom:20px}
+small,.quiet,figcaption,footer{color:var(--soft);font-size:14px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,40px);line-height:1.35;letter-spacing:-.04em;margin:9px 0 15px}
+h2{font-size:24px;margin-bottom:14px}h3{font-size:17px;margin-bottom:4px}
+b,strong{color:var(--forest)}.intro{font-size:17px;max-width:790px;color:#466263}
+ol{list-style:none;margin:27px 0 20px;padding:0;display:grid;gap:20px;counter-reset:n}
+li{padding-left:51px;position:relative;counter-increment:n}
+li::before{content:counter(n);position:absolute;left:0;top:1px;display:grid;place-items:center;font-weight:700;width:34px;height:34px;color:var(--forest);border-radius:50%;background:#e1f2ed}
+figure{margin:22px 0 0}img{max-width:100%;height:auto;display:block;border:1px solid #d6e5e1;border-radius:12px}figcaption{margin-top:9px}
+aside{background:#fff6e4;border-radius:12px;padding:15px 18px;color:#714f1a;font-size:15px}aside b{color:#774d0c}
+dl{display:grid;grid-template-columns:165px 1fr;gap:0;margin:8px 0 20px}dt,dd{margin:0;border-top:1px solid var(--line);padding:13px 5px}dt{font-weight:700;color:var(--forest)}dd{color:#365557}
+details{margin:0;border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}details p{padding-top:9px;color:#456265}footer{padding:4px}
+@media(max-width:660px){main{padding:20px 12px}section{padding:22px 19px}dl{display:block}dt{padding:12px 0 0}dd{padding:3px 0 13px;border-top:0}li{padding-left:40px}header,nav{gap:12px}nav{justify-content:start}}
+@media print{body{background:white;font-size:12px}nav{display:none}main{padding:0}section{padding:10px;border:0}img{width:78%}section,li,figure{break-inside:avoid}}
+</style></head>
+<body><main id="top">
+<header><span><i></i>拾页 <small>内容分析版 1.5.0</small></span><nav><a href="#choose">先选输出</a><a href="#tasks">断点续传</a><a href="#library">文章库</a><a href="#fields">字段模板</a><a href="#start">完整下载</a><a href="#help">常见问题</a></nav></header>
+<section id="choose"><small>第一次使用　/　Windows 10、11 64 位</small>
+<h1>选好要保存的内容，再开始采集</h1>
+<p class="intro">完整解压便携包，双击「拾页内容分析版.exe」。整号采集需要本机个人微信已登录。先选「整个公众号」，粘贴该公众号任意一篇公开文章链接，也可以在电脑微信中打开文章后勾选「使用电脑微信当前页」。</p>
+<dl><dt>保存文章和数据</dt><dd>需要全文时，选择 HTML、Markdown、PDF 或含 TXT 的正文分析包，可同时生成 Excel。默认开启后台下载，按近一周筛选。</dd>
+<dt>仅导出表格</dt><dd>首次默认勾选<b>标题、编辑、阅读量</b>。可直接改六个常用字段，也可点「全部字段与模板」选择其他列。会导出 Excel 与离线表格，只有勾选「正文」才在表格内保留全文。提取编辑仍需逐篇读取。</dd></dl>
+<figure><img alt="仅导出表格模式下的六个常用字段及底部摘要" src="images/table.png"><figcaption>此处使用虚构的示例链接。实际使用请替换为自己的目标文章。点击底部摘要旁的「修改」可快速回到导出选项。</figcaption></figure>
+<p>下载前看左下角的时间、导出列或文件类型、读取方式及保存目录。小窗口可在左边上下滚动，摘要和目录会保留。勾选了「使用电脑微信当前页」会忽略填写的链接，后台阶段会收起该阅读窗口的全部标签，请使用独立的阅读窗口。</p>
+<p>右下角的「本批内容分析」查看这一次的结果。顶部「跨批次文章库」查询同一个保存目录中多个任务的成功记录，两个入口覆盖的范围不同。</p>
+</section>
+<section id="tasks"><small>任务中心　/　断点续传与重试</small>
+<h2>下载中断，接着上次继续</h2>
+<p class="intro">每篇文章的进度会自动保存在所选目录。1.5.0 支持直接读取 1.4.0 的任务，无需导入或转换。点「暂停任务」后，等窗口完成汇总再退出。重新打开时，先确认左下角的「保存到」选中了原来的文章库。</p>
+<ol><li><h3>在右上角点「任务中心」</h3><p>选择「暂停待续」，选中原任务，核对公众号、日期和导出条件。点「逐篇进度」可筛选失败项，查看每篇尝试次数和上次原因。</p></li>
+<li><h3>选择本次要处理的文章</h3><p><b>继续未完成</b> 会补上待处理项和失败项。<b>只重试失败</b> 会保留待处理项不动。没有失败项时，后一个按钮会变灰。正常暂停时正在读取的那篇仍在待处理里。已经失败的文章再次暂停时仍归入失败。</p></li>
+<li><h3>查看原结果文件夹</h3><p>原来选的日期、关键词、格式和字段会保留，即使跨天也不用再填。已完整保存的文章沿用当时的阅读量。原目录内的结果表和目录页会重新汇总，请先关掉打开的 Excel。如需保留人工修改，请另存一份副本。</p></li></ol>
+<figure><img alt="模拟暂停后按钮明确标出重试 1 篇或继续 4 篇" src="images/pause.png"><figcaption>此例导出 6 行，只有 2 篇逐篇取得，另 4 行仅有列表信息。「按当前条件新建任务」会单独创建另一批。点击「任务提示」查看中断说明。</figcaption></figure>
+<figure><img alt="任务中心显示两篇已完成、一篇失败和三篇待处理的模拟任务" src="images/tasks.png"><figcaption>上图为离线模拟。点「只重试失败」本次只处理 1 篇。它成功后，另 3 篇仍要点「继续未完成」。</figcaption></figure>
+<aside><b>不要把列表补记当成完成</b>　逐篇进度只统计已确认清单。只从历史列表取得的标题和读数可能出现在明细里，但不会增加已完成篇数。微信没有显示阅读量、文章没有公开编辑署名时记为未知，不会反复重试。</aside>
+<p>恢复整号任务可能需要再次进入微信、查找历史列表。使用当前页的任务请先选中原公众号。用链接启动且原窗口仍有多个标签时，也可在任务中心勾选「本次改用微信当前页」。原列表未成形或使用了「只读列表」时需重新扫描。遇到同日重名、列表已改变、公众号不匹配时会保留未核对项。出现微信验证请按官方提示处理。</p>
+<p><b>换机续传</b>　先暂停并退出拾页。把「保存到」所指的整个文件夹复制到新电脑，里面要有「拾页记录」和各个原结果文件夹。新机解压程序，登录个人微信，点「更改」选复制后的上层文章库，再打开任务中心。本地存档任务还需能访问原始网页文件。请保管好个人任务记录，不要随软件分享。</p>
+<p><b>多个公众号</b>　取消「使用电脑微信当前页」，每次粘贴一个公众号的一篇文章链接并点「加入队列」。重复操作，再到「任务中心」的「待运行」页，核对顺序后点「按顺序运行」。首页「任务中心」旁的数字是当前保存目录的待运行任务数，退出重开后仍可看到。「暂停待续」中的任务不会自动进入待运行队列。每个公众号启动时微信可能短暂出现。点击暂停或遇到窗口保护、登录验证时，后续任务会留在队列里，处理完原任务后可另行启动。</p>
+</section>
+<section id="library"><small>本地记录　/　跨批次比较</small><h2>按公开署名看选题和阅读表现</h2>
+<p class="intro">点击「跨批次文章库」。上方显示所选范围的批次、公众号数量和发布日期跨度。先选公众号，也可以输入署名、发布日期或标题关键词。切换左侧下拉框可浏览八张表，点「导出分析 Excel」会把当前筛选的八张表写到「拾页记录」中。常规单次任务的报告仍为两张表。</p>
+<figure><img alt="按公开编辑署名汇总阅读量与十万加文章的示例" src="images/library.png"><figcaption>演示数据为虚构样本。可切换查看阅读变化、发布时间和前后期对比。</figcaption></figure>
+<p><b>查看未知数据</b>　点击上方的「阅读未知」「达标未知」或「编辑未识别」，可核对当前筛选范围的文章。点击表格内带下划线的数字，只显示对应编辑、时段或标题短语所含的文章。双击明细可打开最近的结果目录。这个操作只查看记录，不会自动重试。</p>
+<figure><img alt="达标未知明细中列出未取得读数和只显示10万的两篇模拟文章" src="images/unknown.png"><figcaption>「阅读未知」包含未显示和未采集。「达标未知」还包括只显示「10万」等不能确认是否为「10万+」的读数，两项有重叠，不能相加。已显示的零按零保留。</figcaption></figure>
+<dl><dt>文章库与阅读记录</dt><dd>只纳入本目录中 1.4 及更新版本成功入库的记录。同一原文链接合并展示，不同任务的观察时间会分别保留。没有链接的条目会单列，可能有重复。自选字段未选原文链接时，库中使用链接摘要去重，不在明细里补写地址。</dd>
+<dt>编辑统计与 10万+ 文章</dt><dd>每个字段使用最近一次选择该字段的任务记录。缺少署名不推断身份。只计算明确达标的篇数，占比是确认达标篇数除以相应组内全部篇数，尚有未知时只表示下限。没有显示的数值与 0 分开。</dd>
+<dt>阅读变化</dt><dd>需要在不同任务重新读取同一原文。续传不会刷新历史读数。只计算来源一致、前后时间可辨的精确整数差，缩写值、带加号的读数、来源变更和本地存档不推算差额。</dd>
+<dt>标题短语与发布时间</dt><dd>未输入关键词时显示重复出现的标题片段，供查找线索。输入多个词后，可比较各词覆盖的文章，结果可重叠。只有日期的文章不推断发布时间段。</dd>
+<dt>前后期对比</dt><dd>按发布日期对比指定日期和前一个等长周期。没选日期时，以符合筛选的最近发文日为终点，各取七天。无记录不代表当时没有发文。</dd></dl></section>
+<section id="fields"><small>自选字段　/　每篇一行</small>
+<h2>只要标题、编辑和阅读量</h2>
+<p class="intro">主窗口选「仅导出表格」。确认底部显示这三列即可。如之前改过字段，可点「全部字段与模板」，选「标题＋编辑＋阅读量」，点「应用字段」。</p>
+<figure><img style="width:540px;display:block;margin:auto" alt="勾选标题、编辑和阅读量，其余字段留空" src="images/fields.png"><figcaption>还可只勾一列，或另选发布日期、原文链接、责任编辑、作者、记者、正文等。切回「保存文章和数据」时，之前勾选的文章格式会保留。</figcaption></figure>
+<ol><li><h3>从微信读取</h3><p>登录电脑微信，在独立阅读窗口打开目标公众号的一篇文章。回到拾页，选「整个公众号」和「使用电脑微信当前页」，设好日期，点「采集并导出」。如需对照全量数据，可先留空关键词。</p></li>
+<li><h3>看结果</h3><p>打开「Excel 明细」检查「文章明细」中的三列。「统计汇总」会提示有多少条缺少署名或阅读量。右下角的「本批内容分析」打开可搜索、排序的离线表格，可在已保留的列里继续做减法。</p></li></ol>
+<aside><b>字段模板</b>　勾选所需字段，点「保存为模板」，例如取名「编辑周报」。可以保存多组，在同一保存目录里切换。编辑常在文末，选了编辑仍会逐篇读取。未勾「正文」时不保存正文或配图。任务记录仍保存定位所需的公开标题、日期、来源和任务条件。选「正文」时会在任务记录里保留正文用于恢复。</aside>
+<p>「编辑」优先显示原文编辑。只有责任编辑时，会在姓名后标出角色。想保留两种署名可同时勾选「责任编辑」。未读到的字段标为「未知」，已显示的 0 会保留。超长正文写入 Excel 时会分到右侧续列，同一篇仍占一行。</p>
+</section>
+<section id="history"><h2>把 1.2.1 已下载的内容重新导出</h2>
+<p>等正在运行的任务结束，关闭旧版本，再运行 1.5.0。选择「本地存档」→「选文件夹」，选中同时包含「内容分析.html」和「文章目录.html」的那一级文件夹。保持「全部时间」，确认字段，点「导出所选字段」。结果会放在新文件夹中。</p>
+<p>该入口只读取原分析页收录的文章，按原文链接和标题核对存档阅读量，不联网更新。避免把两个批次的文件混放。没有可靠匹配时标为未知。原任务未留下的部分字段会变灰。若选择的是新版本生成的精简表，直接打开其中的「内容分析.html」继续选列。</p></section>
+<section id="start"><small>Windows 10 / 11 · 64 位</small>
+<h2>完整下载，建立自己的文章库</h2>
+<p class="intro">整号下载使用电脑上已登录的个人微信。无需登录微信公众平台，不用提供密钥、上传文件或调用 AI。双击「拾页内容分析版.exe」就能使用。</p>
+<ol><li><h3>在拾页里选择「整个公众号」</h3><p>粘贴目标公众号的一篇微信文章链接。若已在电脑微信里打开该文，选中页面并勾选「使用电脑微信当前页」。勾选后会忽略粘贴的链接。请使用单独的微信阅读窗口，里面的其他标签也会一起收起。</p></li>
+<li><h3>选日期，先留空关键词</h3><p>第一次建议选「指定一天」，也可用近一周、近一个月、近一年、全部时间或指定起止日期。日期按北京时间计算，包含首尾两天。为比较多个编辑，建议先保留日期范围内的所有文章，事后可以离线反复筛选。</p></li>
+<li><h3>选「保存文章和数据」，保留正文分析包、HTML、Excel 和后台下载</h3><p>点击「开始下载」。默认不取图片。需要图文副本可另选配图、Markdown 或 PDF。请保持桌面解锁、个人微信在线。启动时微信可能出现一次，进入后台后不要切换专用阅读窗口里的标签。</p></li></ol>
+<aside><b>批量任务建议</b>　先按天或按周下载。后台模式仍会让微信在屏幕外逐篇加载。若有长时间不操作电脑的机会，可让拾页窗口留在前台。微信可能短暂请求键盘焦点，无法交还时会停下并保留文件。完全不能被打断时，请先使用「公开链接」或「本地存档」。</aside>
+<figure><img alt="拾页窗口的默认下载选项与内容分析入口" src="images/home.png"><figcaption>左侧设置日期与保存内容，右侧显示进度。窗口较小时，保存目录和输出摘要仍固定在开始按钮上方。</figcaption></figure></section>
+<section id="read"><h2>把署名、阅读量和正文放在一起看</h2>
+<dl><dt>内容分析.html</dt><dd>选日期、署名和关键词。在「阅读正文」中可看到每篇的阅读量。切到「字段对照与导出」，点「自选字段」调整表格，按列名排序，可再按阅读量筛选。点「导出 Excel」或「导出 TXT」导出所有匹配页。仅新文件按选择精简，原始分析页仍包含正文。浏览时无需联网，点微信原文才会访问外部链接。</dd>
+<dt>合并正文.txt</dt><dd>适合导入本地文本分析软件。每篇有标题、阅读量、原文链接、时间、署名和正文，未被署名筛选的文章也保留在本次全集中。</dd>
+<dt>统计报告.xlsx</dt><dd>共两张表。打开「文章明细」查看编辑、责任编辑、记者、作者、校对、署名原文和出处。可点击本地文件或原文链接核对。「统计汇总」会区分目录条目和实际纳入的正文。</dd>
+<dt>文章文件夹</dt><dd>逐篇保存 TXT，以及选择的 HTML、Markdown 或 PDF。把结果复制到另一台电脑时，请连同整个文件夹一起复制，以免相对链接或配图失效。</dd>
+<dt>未完成事项.txt</dt><dd>有缺失或中断时才会生成。请根据原因判断是否需要重试。已读到标题且无法保存正文的条目不会混进正文分析页。</dd></dl>
+<p><b>署名的含义</b>　“本期编辑”“责任编辑”“记者”按文章刊出的文字分别记录。同一署名可能是笔名或多人共用的名称。未读到明确署名时记为未知。首行媒体名和短句只供人工复核，程序不会替你认定化名背后的身份。</p>
+<p class="quiet">阅读量仅记录微信实际显示的数值，缺失时用未知。文章中的图表、图片文字、音视频、评论、无法公开查看的内容和部分链接文字可能缺失。使用时请对照原文。</p></section>
+<section id="more"><h2>另外三种使用方式</h2><dl>
+<dt>微信单篇</dt><dd>只下载指定的一篇。可用来先核对标题、正文和署名是否符合预期。</dd>
+<dt>公开链接</dt><dd>无需启动微信。可粘贴多条文章链接，每行一条，或粘贴公开合集。也可只输入一篇并勾选「从正文继续查找同号文章」，沿文内链接核对同号，最多检查 100 条。只覆盖可直接打开的链接，无法由此确认完整历史。遇到验证会停止。</dd>
+<dt>本地存档</dt><dd>不联网。选择过去保存的微信文章 HTML 或 MHTML 文件夹，重新提取署名和全文，可把多天结果合并检索。相同原文链接只收录一次。建议选择各批次的「文章」文件夹，另选一个保存位置。</dd>
+</dl><p>想直接筛选姓名时，在关键词后选「只查署名」。只会匹配明确署名，不会把普通正文中的受访者或被报道者当成署名。若想查找没有角色标注的首行名字，请用标题和正文搜索。</p></section>
+<section id="help"><h2>任务中断时怎么继续</h2>
+<details open><summary>遇到保护状态 52 或 55 怎么办？</summary><p>微信阅读窗口可能在打开新标签时请求前台。拾页会先尝试自动交还焦点。状态 52 表示阅读窗口未能收起，55 表示恢复阅读区后仍无法确认前台稳定。请先选中原公众号主页，回到「任务中心」继续。任务期间可以使用微信聊天和其他软件，请让专用阅读窗口留在后台。</p></details>
+<details open><summary>1.3 及更早版本的任务在哪里？</summary><p>旧版没有逐篇失败清单，无法只重试失败。以前的常规正文任务若留有「拾页续传记录.db」，保持原目录不动，选原公众号和相同的日期、关键词、格式、配图与保存位置，打开「高级选项」，勾选「旧版续传」。核对通过的完整文章会复制到新目录。新任务请保持不勾选。</p></details>
+<details open><summary>微信登录着，为什么没有开始？</summary><p>若微信搜索打不开入口，请在个人微信内置阅读器中单独打开一篇并等待正文显示，回到拾页选「使用电脑微信当前页」。若提示阅读窗占用前台，请先选中拾页并保持桌面解锁。若出现平台验证或访问限制，停止任务，按微信官方页面提示处理。软件不会自动跳过验证或切换账号。</p></details>
+<details open><summary>为什么候选文章数量多于实际保存的正文？</summary><p>候选是公众号文章栏的列表。过滤条件、重复链接、未显示正文、图片动态或中断都会造成差异。请查看「统计报告.xlsx」的采集状态和备注。单独的贴图、视频或直播没有纳入整号文章栏。只读列表模式不会保存正文。</p></details>
+</section><footer><span>请仅保存和使用有权使用的公开文章，转载或分享前核对授权。</span><a href="#top">返回顶部 ↑</a></footer>
+</main></body></html>

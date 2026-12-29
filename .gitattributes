@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+# Retain the upstream license texts unchanged.
+/LICENSE -text
+/licenses/*.txt -text -diff
